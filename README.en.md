@@ -11,7 +11,7 @@ This repository includes the complete modified DSH Crew plugin and its companion
 - **Live activity.** Inspect committed messages, terminal commands, tool events, and partial assistant text when the Hub has it available.
 - **In-turn steering.** Send an instruction to the running DSH session using its Job ID. The active tool can finish, and the model receives the message on its next step. The receipt includes a message ID that can be tracked from pending delivery to the conversation history.
 - **Same-session follow-up.** Continue a completed task using its original Job ID and Session ID. The `ds-flash` and `ds-pro` roles report both IDs.
-- **Model compatibility.** Pass `effort: "auto"` to use the selected model’s default reasoning setting. This was tested with Qwen4 Max through Alibaba Cloud Model Studio.
+- **Model compatibility.** Pass `effort: "auto"` to use the selected model’s default reasoning setting.
 
 ## Requirements
 
