@@ -99,4 +99,4 @@ When reporting a problem, include the Windows, Node.js, DSH, and Crew versions a
 
 ## License and credits
 
-Distributed under the [MIT License](LICENSE) with the original copyright notice retained. [ZSeven-W](https://github.com/ZSeven-W) created and maintains the [original DSH Crew plugin](https://github.com/ZSeven-W/dsh-crew). This edition is based on upstream `0.1.0-rc.15`, commit [`b00cc6d`](https://github.com/ZSeven-W/dsh-crew/commit/b00cc6d039cdecf8563b8863aa4b5404285f6e83). [I-am-not-sure](https://github.com/I-am-not-sure) designed and tested the live activity, steering, and Codex integration changes, with AI-assisted implementation.
+Based on [ZSeven-W’s DSH Crew](https://github.com/ZSeven-W/dsh-crew) and distributed under the [MIT License](LICENSE).

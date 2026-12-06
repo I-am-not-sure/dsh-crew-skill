@@ -100,4 +100,4 @@ node --check skills/dsh-crew/scripts/session-journal.mjs
 
 ## 许可证与致谢
 
-本仓库采用 [MIT License](LICENSE)，并保留上游的原始版权声明。DSH Crew 原插件由 [ZSeven-W](https://github.com/ZSeven-W) 开发和维护。运行中纠偏、实时活动和 Codex 集成改动由 [I-am-not-sure](https://github.com/I-am-not-sure) 设计与测试，AI 协助实现。 [上游仓库](https://github.com/ZSeven-W/dsh-crew)
+本项目基于 [ZSeven-W 的 DSH Crew](https://github.com/ZSeven-W/dsh-crew)，采用 [MIT 许可证](LICENSE)。
