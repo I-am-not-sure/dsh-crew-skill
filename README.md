@@ -1,5 +1,7 @@
 # DSH Crew 改版 · 实时读取与运行中纠偏
 
+[English](README.en.md)
+
 在 Windows 上从 Codex 委派任务给本机 DeepSeek Harness（DSH）。长任务可以先拿到 Job ID，再查看进度、补充指令、续聊或取消。当前 Codex 会话没有直接挂载 Crew MCP 时，技能自带的 Node.js 脚本可以调用同一个本地 Hub。
 
 本仓库包含完整的 DSH Crew 插件及配套的 Codex 技能。克隆本仓库即可在本地打包并安装改版。安装仍需要 DeepSeek Harness 和标准运行时依赖。感谢 [ZSeven-W](https://github.com/ZSeven-W) 创建和维护 [ZSeven-W/dsh-crew](https://github.com/ZSeven-W/dsh-crew)。改版基于上游 `0.1.0-rc.15`，提交 [`b00cc6d`](https://github.com/ZSeven-W/dsh-crew/commit/b00cc6d039cdecf8563b8863aa4b5404285f6e83)。
@@ -94,7 +96,7 @@ node --check skills/dsh-crew/scripts/crew.mjs
 node --check skills/dsh-crew/scripts/session-journal.mjs
 ```
 
-报告改版问题时，请附上 Windows、Node.js、DSH、Crew 版本和脱敏后的 CLI 错误。上游文档随仓库保留。 [上游 README](README.upstream.md)
+报告改版问题时，请附上 Windows、Node.js、DSH、Crew 版本和脱敏后的 CLI 错误。原版文档可在上游仓库查看。 [上游 README](https://github.com/ZSeven-W/dsh-crew/blob/b00cc6d039cdecf8563b8863aa4b5404285f6e83/README.md)
 
 ## 许可证与致谢
 
