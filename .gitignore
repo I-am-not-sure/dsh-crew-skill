@@ -1,0 +1,11 @@
+node_modules/
+.client-build/
+*.log
+*.tgz
+.DS_Store
+
+# Local machine state, never part of the plugin:
+# credentials live in ~/.config/dsh-crew/.env
+
+# logo design iterations stay local
+docs/images/dsh-crew-logo-v*.png
